@@ -1,53 +1,33 @@
-nombre = "Lefteris"
-edad= 29
-print("hola me llamo",nombre)
-print("tengo",edad,"años")
-print("Mi meta es ser ingeniero en AI")
+numero1 = float(input("Primer número: "))
+numero2 = float(input("Segundo número: "))
 
-precio = 500
-descuento = 0.20
+print("Suma:", numero1 + numero2)
+print("Resta:", numero1 - numero2)
+print("Multiplicación:", numero1 * numero2)
+print("División:", numero1 / numero2)
+print("División entera:", numero1 // numero2)
+print("Residuo:", numero1 % numero2)
+print("Potencia:", numero1 ** numero2)
 
-precio_final = precio - precio * descuento
-print("Precio final:",precio_final)
-print(type(precio_final))
+funciones.py:
 
-
-def es_par(numero):
-     return numero % 2 == 0
-
-print(es_par(20))
-print(es_par(13))
-
-
-def letra(promedio):
-    if promedio >= 90:
-       return "A"
-    elif promedio >= 80:
-       return "B"
-    elif promedio >= 70:
-       return "C"
-    else:
-       return "D"
-
-print(letra(96))
-print(letra(77.5))
-print(letra(50))
-
-promedio = 77.5
-
-
-letra_final = letra(promedio)
-print("Letra:", letra_final)
-
-
+python
 def area_circulo(radio):
     return 3.14159 * radio ** 2
 
+def es_par(numero):
+    return numero % 2 == 0
+
+def letra(promedio):
+    if promedio >= 90:
+        return "A"
+    elif promedio >= 80:
+        return "B"
+    elif promedio >= 70:
+        return "C"
+    else:
+        return "D"
+
 print(area_circulo(20))
-
-
-def saludar():
-   print("Hola, Lefteris")
-
-saludar()
-saludar()
+print(es_par(20))
+print(letra(77.5))
